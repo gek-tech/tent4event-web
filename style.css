@@ -64,7 +64,16 @@ section { padding: clamp(72px, 11vw, 128px) 0; }
 .size { color: var(--muted); font-size: 15px; }
 .price { margin-top: 10px; font-family: "Manrope", sans-serif; font-size: 1.15rem; font-weight: 700; }
 .price span { font-weight: 500; color: var(--muted); font-size: .9rem; }
-.note { margin-top: 28px; color: var(--muted); font-size: 15px; text-align: center; }
+.weekend { color: var(--accent); font-weight: 700; font-size: 15px; }
+.note { margin: 28px auto 0; color: var(--muted); font-size: 15px; text-align: center; max-width: 60ch; }
+.examples { margin-top: 72px; }
+.examples h3 { font-size: clamp(1.5rem, 3vw, 2rem); }
+.ex-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-top: 28px; }
+.ex { background: var(--paper); border-radius: var(--radius); padding: 26px 24px; }
+.ex-what { font: 700 1.1rem "Manrope", sans-serif; }
+.ex-detail { color: var(--muted); font-size: 15px; margin-top: 4px; }
+.ex-price { margin-top: 14px; font: 800 1.5rem "Manrope", sans-serif; color: var(--accent); }
+@media (max-width: 860px) { .ex-grid { grid-template-columns: 1fr; } }
 
 /* Abholung oder Aufbau */
 .choice { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-top: 56px; }
